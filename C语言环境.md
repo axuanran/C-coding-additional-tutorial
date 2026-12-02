@@ -17,8 +17,9 @@ Code::Blocks 由于其不需要自行安装 C编译器 （自带编译器），�
 
 CodingGround: https://tutorialspoint.com/compile_c_online.php
 OnlineGDB: https://onlinegdb.com/online_c_compiler
-
+![alt text](<image/2026_December_03_00_04_14 chrome.png>)
 在编程语言学习上和使用自己电脑配置环境没有差别
 
 AI 工具的使用教程：
   DSH：
+s
